@@ -1,0 +1,10 @@
+#!init.mecha:
+<review_framework>
+  {1}:[AI_FRAMEWORK_DATABASE]:(Framework/.god.mecha)
+  <init>
+    <parameters>
+      {1}:[sys_prompt]:(prompt.mecha)
+      {2}:[persona]:(persona.mecha)
+    </parameters>
+  </init>
+</review_framework>
